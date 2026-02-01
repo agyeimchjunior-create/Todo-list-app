@@ -1,0 +1,48 @@
+
+ul li {
+   list-style: none;
+   font-size: 17px;
+   padding: 12px 8px 12px 50px;
+   user-select: none;
+   cursor:pointer;
+   position: relative;
+   margin-top: 20px;
+   margin-left: 10px;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-image: url('../assets/circle_24dp_000000_FILL1_wght400_GRAD0_opsz24.svg');
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 4px;
+ 
+}
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+     background-image: url('../assets/check_circle_24dp_75FB4C_FILL0_wght400_GRAD0_opsz24.svg');
+
+}
+ul li span {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width:40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+}
+ul li span:hover {
+    background-color: rgb(216, 225, 225);
+}

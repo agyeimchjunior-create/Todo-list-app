@@ -2,8 +2,9 @@ import React, { useState, useEffect } from 'react'
 
 
 import TodoImg from '../assets/contract_edit_24dp_75FB4C_FILL0_wght400_GRAD0_opsz24.svg'
-import Circle from '../assets/circle_24dp_000000_FILL1_wght400_GRAD0_opsz24.svg'
+import Circle from '../assets/circle_24dp_CCCCCC_FILL1_wght400_GRAD0_opsz24.png'
 import Checked from '../assets/check_circle_24dp_75FB4C_FILL0_wght400_GRAD0_opsz24.svg'
+
 
 const Todo = () => {
   // Load once directly from localStorage
